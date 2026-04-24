@@ -1,0 +1,43 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# 编译产物
+*.apk
+*.ap_
+*.dex
+*.class
+/bin/
+/build/
+*/build/
+release/
+out/
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio 配置
+*.iml
+.idea/
+.externalNativeBuild
+.cxx
+captures/
+
+# 本地 SDK 配置（绝对不能传）
+local.properties
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
